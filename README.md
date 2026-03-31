@@ -1,12 +1,5 @@
-This repository has been created with [setup-sda](https://github.com/nshiab/setup-sda/).
+# sac-intakes-outcomes
 
-It's using [simple-data-analysis](https://github.com/nshiab/simple-data-analysis) and [journalism](https://github.com/nshiab/journalism).
+This connected scatterplot was created with Observable Plot, and shows the relationship between adoption rates and euthanasia rates for dogs in U.S. animal shelters from 2021-2023. (Only organizations reporting data to Shelter Animals Count are included.)
 
-Here's the recommended workflow:
-
-- Put your raw data in the `sda/data` folder. Note that this folder is gitignored.
-- Use the `sda/main.ts` file to clean and process your raw data. Write the results to the `sda/output` folder.
-
-When working on your project, use the following command:
-
-- `npm run sda` will watch your `sda/main.ts` and its dependencies. Everytime you'll save some changes, the data will be reprocessed.
+![Adoption rate vs. euthanasia rate by region, 2021-2023](sda/output/adoption-euthanasia-by-region.png)
