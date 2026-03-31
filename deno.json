@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "@nshiab/simple-data-analysis": "jsr:@nshiab/simple-data-analysis@^5.18.8"
+  }
+}
